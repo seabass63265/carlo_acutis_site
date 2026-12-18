@@ -71,6 +71,24 @@ const PAGE_THEMES: Record<string, NavTheme> = {
     linkHover: "hover:text-white",
     divider: "border-white/10",
   },
+  "/programs": {
+    bg: "bg-transparent",
+    scrollBg: "bg-navy-dark/90 backdrop-blur-sm",
+    mobileBg: "bg-navy-dark",
+    logoText: "text-white",
+    linkText: "text-white/60",
+    linkHover: "hover:text-white",
+    divider: "border-white/10",
+  },
+  "/partner-with-us": {
+    bg: "bg-transparent",
+    scrollBg: "bg-navy-dark/90 backdrop-blur-sm",
+    mobileBg: "bg-navy-dark",
+    logoText: "text-white",
+    linkText: "text-white/60",
+    linkHover: "hover:text-white",
+    divider: "border-white/10",
+  },
   "/contact": {
     bg: "bg-[#1C1C2E]",
     scrollBg: "bg-[#1C1C2E]",
@@ -139,6 +157,8 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [carloVideo, setCarloVideo] = useState(false);
   const [fadeOut, setFadeOut] = useState(false);
+  const [carloDropdownOpen, setCarloDropdownOpen] = useState(false);
+  const [mobileCarloOpen, setMobileCarloOpen] = useState(false);
   const pathname = usePathname();
   const router = useRouter();
   const { trigger: wipeTo } = useSvgWipe();
@@ -189,6 +209,7 @@ export default function Navbar() {
 
   useEffect(() => {
     setMobileOpen(false);
+    setMobileCarloOpen(false);
   }, [pathname]);
 
   // On the About page, keep the fixed navbar hidden until AboutHero's image
@@ -298,22 +319,58 @@ export default function Navbar() {
             {t("aboutUs")}
           </button>
 
-          <button
-            onClick={handleCarloClick}
-            className={`text-[11px] font-sans font-medium tracking-[0.2em] uppercase transition-colors duration-200 ${
-              pathname === "/carlo" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`
-            }`}
+          <div
+            className="relative"
+            onMouseEnter={() => setCarloDropdownOpen(true)}
+            onMouseLeave={() => setCarloDropdownOpen(false)}
           >
-            {t("carloStory")}
-          </button>
+            <button
+              onClick={handleCarloClick}
+              className={`flex items-center gap-1 text-[11px] font-sans font-medium tracking-[0.2em] uppercase transition-colors duration-200 ${
+                pathname === "/carlo" || pathname === "/eucharistic-miracles" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`
+              }`}
+            >
+              {t("carloStory")}
+              <svg
+                width="9"
+                height="9"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className={`transition-transform duration-200 ${carloDropdownOpen ? "rotate-180" : ""}`}
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+
+            <div
+              className={`absolute top-full left-0 pt-3 transition-all duration-150 ${
+                carloDropdownOpen ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-1"
+              }`}
+            >
+              <div className="bg-white rounded-sm shadow-lg shadow-navy/10 border border-navy/5 py-2 min-w-[150px]">
+                <button
+                  onClick={() => { setCarloDropdownOpen(false); wipeTo("/eucharistic-miracles"); }}
+                  className={`block w-full text-left px-4 py-2.5 text-[11px] font-sans font-medium tracking-[0.15em] uppercase transition-colors duration-150 ${
+                    pathname === "/eucharistic-miracles" ? "text-gold" : "text-navy/60 hover:text-navy hover:bg-cream"
+                  }`}
+                >
+                  {t("miracles")}
+                </button>
+              </div>
+            </div>
+          </div>
 
           <button
-            onClick={() => wipeTo("/eucharistic-miracles")}
+            onClick={() => wipeTo("/programs")}
             className={`text-[11px] font-sans font-medium tracking-[0.2em] uppercase transition-colors duration-200 ${
-              pathname === "/eucharistic-miracles" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`
+              pathname === "/programs" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`
             }`}
           >
-            {t("miracles")}
+            {t("programs")}
           </button>
 
           <button
@@ -323,6 +380,15 @@ export default function Navbar() {
             }`}
           >
             {t("youthCouncil")}
+          </button>
+
+          <button
+            onClick={() => wipeTo("/partner-with-us")}
+            className={`text-[11px] font-sans font-medium tracking-[0.2em] uppercase transition-colors duration-200 ${
+              pathname === "/partner-with-us" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`
+            }`}
+          >
+            {t("partnerWithUs")}
           </button>
 
           <button
@@ -369,23 +435,60 @@ export default function Navbar() {
           >
             {t("aboutUs")}
           </button>
+          <div className={`border-b ${theme.divider}`}>
+            <div className="flex items-center justify-between">
+              <button
+                onClick={() => { setMobileOpen(false); handleCarloClick({ preventDefault: () => {} } as React.MouseEvent); }}
+                className={`py-3.5 text-[11px] font-sans font-medium tracking-[0.2em] uppercase text-left transition-colors duration-200 ${pathname === "/carlo" || pathname === "/eucharistic-miracles" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`}`}
+              >
+                {t("carloStory")}
+              </button>
+              <button
+                onClick={() => setMobileCarloOpen(!mobileCarloOpen)}
+                aria-label={t("miracles")}
+                className={`p-3.5 -mr-3.5 transition-colors duration-200 ${theme.linkText} ${theme.linkHover}`}
+              >
+                <svg
+                  width="11"
+                  height="11"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className={`transition-transform duration-200 ${mobileCarloOpen ? "rotate-180" : ""}`}
+                >
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </button>
+            </div>
+            <div className={`overflow-hidden transition-all duration-200 ${mobileCarloOpen ? "max-h-16 opacity-100 pb-3" : "max-h-0 opacity-0"}`}>
+              <button
+                onClick={() => { setMobileOpen(false); wipeTo("/eucharistic-miracles"); }}
+                className={`pl-4 text-[11px] font-sans font-medium tracking-[0.15em] uppercase text-left transition-colors duration-200 block ${pathname === "/eucharistic-miracles" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`}`}
+              >
+                {t("miracles")}
+              </button>
+            </div>
+          </div>
           <button
-            onClick={() => { setMobileOpen(false); handleCarloClick({ preventDefault: () => {} } as React.MouseEvent); }}
-            className={`py-3.5 text-[11px] font-sans font-medium tracking-[0.2em] uppercase border-b text-left transition-colors duration-200 ${theme.divider} ${pathname === "/carlo" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`}`}
+            onClick={() => { setMobileOpen(false); wipeTo("/programs"); }}
+            className={`py-3.5 text-[11px] font-sans font-medium tracking-[0.2em] uppercase border-b text-left transition-colors duration-200 ${theme.divider} ${pathname === "/programs" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`}`}
           >
-            {t("carloStory")}
-          </button>
-          <button
-            onClick={() => { setMobileOpen(false); wipeTo("/eucharistic-miracles"); }}
-            className={`py-3.5 text-[11px] font-sans font-medium tracking-[0.2em] uppercase border-b text-left transition-colors duration-200 ${theme.divider} ${pathname === "/eucharistic-miracles" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`}`}
-          >
-            {t("miracles")}
+            {t("programs")}
           </button>
           <button
             onClick={() => { setMobileOpen(false); wipeTo("/youth-council"); }}
             className={`py-3.5 text-[11px] font-sans font-medium tracking-[0.2em] uppercase border-b text-left transition-colors duration-200 ${theme.divider} ${pathname === "/youth-council" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`}`}
           >
             {t("youthCouncil")}
+          </button>
+          <button
+            onClick={() => { setMobileOpen(false); wipeTo("/partner-with-us"); }}
+            className={`py-3.5 text-[11px] font-sans font-medium tracking-[0.2em] uppercase border-b text-left transition-colors duration-200 ${theme.divider} ${pathname === "/partner-with-us" ? "text-gold" : `${theme.linkText} ${theme.linkHover}`}`}
+          >
+            {t("partnerWithUs")}
           </button>
           <button
             onClick={() => { setMobileOpen(false); wipeTo("/contact"); }}

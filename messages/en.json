@@ -10,7 +10,9 @@
     "menuToggle": "Toggle navigation menu",
     "changeLanguage": "Change language",
     "brand": "Friends of St. Carlo Acutis",
-    "tagline": "Building a Global Community of Youth, Faith, Technology & Service"
+    "tagline": "Building a Global Community of Youth, Faith, Technology & Service",
+    "programs": "Programs",
+    "partnerWithUs": "Partner With Us"
   },
   "footer": {
     "brandTagline": "Building a Global Community of Youth, Faith, Technology & Service",
@@ -1660,5 +1662,489 @@
     },
     "metaTitle": "Carlo's Story",
     "metaDescription": "Discover the life of St. Carlo Acutis — the first millennial saint who used technology to bring millions closer to God."
+  },
+  "programs": {
+    "meta": {
+      "title": "Programs",
+      "description": "Friends of St. Carlo Acutis helps young people use AI and emerging technology wisely and for good through three programs: The Originals Academy, The Originals Leadership Program, and Hearthlight Network."
+    },
+    "hero": {
+      "eyebrow": "OUR PROGRAMS",
+      "title1": "Learn it. Lead it.",
+      "title2": "Live it well.",
+      "body": "Friends of St. Carlo Acutis helps young people use AI and emerging technology wisely and for good. Our three programs build the skills, the leaders, and the support at home that make it possible.",
+      "ctaPrimary": "Explore the programs",
+      "ctaSecondary": "Partner with us",
+      "tagline": "BE ORIGINAL. LEAD WITH GOOD.",
+      "imageTag": "PHOTO OR SHORT VIDEO",
+      "imageCaption": "Young people creating on laptops"
+    },
+    "need": {
+      "eyebrow": "THE NEED",
+      "title": "AI moved into young people's lives faster than anyone prepared them for it.",
+      "body": "Young people today aren't only growing up with social media. They're growing up alongside AI: chatbots that act like friends, images that look real and aren't, and feeds that learn exactly what keeps them scrolling. Most are never taught how any of it works, or how to make it work for them instead of against them.",
+      "stats": [
+        {
+          "value": "72%",
+          "label": "of U.S. teens have used an AI companion.",
+          "source": "Source: Common Sense Media, July 2025"
+        },
+        {
+          "value": "1 in 3",
+          "label": "of those teens found the conversations as satisfying as talking with real friends.",
+          "source": "Source: Common Sense Media, July 2025"
+        },
+        {
+          "value": "1 in 8",
+          "label": "teens personally knows someone targeted by deepfake nudes. Only 34% of victims told a parent.",
+          "source": "Source: Thorn, March 2025"
+        }
+      ],
+      "closing": "Few organizations are teaching young people how to respond. Fewer still put young people in charge of the solution. That's where we come in."
+    },
+    "howWeWork": {
+      "eyebrow": "HOW WE WORK",
+      "title": "Three programs that work together.",
+      "body": "Young people gain the knowledge and skills to use technology well. The most committed become leaders who teach their peers. And the adults around them, parents, teachers, and mentors, get the tools to back them up.",
+      "circles": [
+        {
+          "label": "Learn",
+          "sub": "The Originals Academy"
+        },
+        {
+          "label": "Lead",
+          "sub": "The Originals Leadership Program"
+        },
+        {
+          "label": "Support",
+          "sub": "Hearthlight Network"
+        }
+      ],
+      "features": [
+        {
+          "title": "Youth first",
+          "body": "Everything we build starts with what young people need, and young people help shape it through our Youth Council."
+        },
+        {
+          "title": "Peer powered",
+          "body": "Young people often listen to each other in ways they don't listen to adults. We train peer leaders to carry the message."
+        },
+        {
+          "title": "Safe by design",
+          "body": "Screened, trained adults, clear rules for contact, and privacy protections are built into every program."
+        },
+        {
+          "title": "Measured",
+          "body": "Each program tracks who it reaches and what changes, and we share results with our partners and the public."
+        }
+      ]
+    },
+    "academy": {
+      "label": "PROGRAM 01 · LEARN",
+      "title": "The Originals Academy",
+      "subtitle": "Know how it works. Question what you see. Create something good.",
+      "body": "The Originals Academy offers hands-on workshops and short courses where young people learn how AI and emerging technology actually work, think critically about what they see online, and use these tools to create content that does good. It isn't a lecture about screen time. It's a practical, creative course in being in charge of the technology instead of the other way around.",
+      "doTitle": "What participants do",
+      "doItems": [
+        "Learn how AI tools are built, what they do well, and where they get things wrong",
+        "Spot deepfakes, manipulation, and misinformation before they spread",
+        "Build healthy habits around privacy, boundaries, and knowing when to log off",
+        "Create and share an original project, such as a video, story, app prototype, or campaign, that makes their community better"
+      ],
+      "whoTitle": "Who it's for",
+      "who": "Young people at every stage, from middle and high school students to college students and young adults, with workshops designed for each age group.",
+      "whereTitle": "Where",
+      "where": "Online and in person. We offer live virtual workshops young people can join from anywhere, and partner with schools, libraries, youth centers, and community organizations to meet young people where they already are.",
+      "measureTitle": "How we measure results",
+      "measure": "Young people reached, sessions held, change in knowledge and confidence, original projects created",
+      "ctaPrimary": "Host a workshop",
+      "ctaSecondary": "Fund the Academy",
+      "imageCaption": "Academy workshop in action"
+    },
+    "leadership": {
+      "label": "PROGRAM 02 · LEAD",
+      "title": "The Originals Leadership Program",
+      "subtitle": "Your generation. Your voice. Your lead.",
+      "body1": "Young people aren't only tomorrow's leaders. They're leading today, in their schools, their friendships, and the online spaces where their generation lives. The Originals Leadership Program prepares them to lead well in the age of AI and emerging technology: to use these tools responsibly and creatively, to make sound decisions about them, and to help their peers do the same.",
+      "body2": "Through training, mentoring, and hands-on experience, participants lead workshops, build online communities, and launch projects that put technology to work for good. Along the way they build skills that last a lifetime: communication, facilitation, ethical decision-making, teamwork, and the confidence to speak up.",
+      "howTitle": "How it works",
+      "howItems": [
+        {
+          "title": "Learn to lead.",
+          "body": "Leaders train in leadership, facilitation, safeguarding, and the responsible use of AI."
+        },
+        {
+          "title": "Lead their peers.",
+          "body": "Leaders guide workshops and online communities, online or in person, alongside a screened, trained adult."
+        },
+        {
+          "title": "Create for good.",
+          "body": "Leaders design and carry out projects that use technology to serve their communities."
+        },
+        {
+          "title": "Grow.",
+          "body": "Leaders get mentoring, feedback, and real leadership experience that stands out on college and job applications."
+        }
+      ],
+      "whoTitle": "Who it's for",
+      "who": "Young people ready to lead, including members of our Youth Council.",
+      "whereTitle": "Where",
+      "where": "Online and in person, wherever young people connect.",
+      "measureTitle": "How we measure results",
+      "measure": "Leaders trained, peer sessions led, peers reached",
+      "ctaPrimary": "Join the Youth Council",
+      "ctaSecondary": "Sponsor a leader cohort",
+      "imageCaption": "Peer leader running a session"
+    },
+    "hearthlight": {
+      "label": "PROGRAM 03 · SUPPORT",
+      "title": "Hearthlight Network",
+      "subtitle": "Digital Wellness for Families and Educators",
+      "lead": "Young people do better when the adults around them are ready.",
+      "body": "Hearthlight Network gives the adults in a young person's life practical help supporting healthy technology habits and online safety. That includes parents, grandparents, and other relatives, teachers, mentors, coaches, and anyone who works with young people. You don't need to be a tech expert. You need to know what young people are facing, what to say, and where to start.",
+      "offersTitle": "What it offers",
+      "offersItems": [
+        "Family sessions where parents and caregivers learn what young people face online and how to talk about it at home",
+        "Sessions for educators, mentors, coaches, and anyone who works with young people",
+        "Short, practical guides on AI companions, deepfakes, privacy, and screen-time boundaries",
+        "Live virtual sessions and recordings, so anyone can take part from anywhere"
+      ],
+      "whoTitle": "Who it's for",
+      "who": "Parents, grandparents, and other family members, educators, mentors, coaches, and anyone who works with young people.",
+      "whereTitle": "Where",
+      "where": "Online and in person, through schools, parent groups such as PTAs, libraries, workplaces, and community organizations.",
+      "measureTitle": "How we measure results",
+      "measure": "Adults reached, confidence supporting young people, resources used",
+      "ctaPrimary": "Bring Hearthlight to your community",
+      "ctaSecondary": "Fund Hearthlight",
+      "imageCaption": "Parents and educators at a session"
+    },
+    "glance": {
+      "eyebrow": "AT A GLANCE",
+      "title": "Three programs. One goal.",
+      "headers": [
+        "Program",
+        "What it does",
+        "Who it serves",
+        "How we measure results"
+      ],
+      "rows": [
+        {
+          "program": "The Originals Academy",
+          "does": "AI and emerging technology literacy and creation",
+          "serves": "Young people from middle school through young adulthood, with workshops designed for each age group",
+          "measure": "Youth reached; sessions held; change in knowledge and confidence; projects created"
+        },
+        {
+          "program": "The Originals Leadership Program",
+          "does": "Trains young people to lead peer workshops and online communities",
+          "serves": "Young people ready to lead, including Youth Council members",
+          "measure": "Leaders trained; peer sessions led; peers reached"
+        },
+        {
+          "program": "Hearthlight Network",
+          "does": "Digital wellness sessions and guides for adults",
+          "serves": "Family members, educators, mentors, and anyone who works with young people",
+          "measure": "Adults reached; confidence supporting young people; resources used"
+        }
+      ]
+    },
+    "safety": {
+      "eyebrow": "SAFE BY DESIGN",
+      "title": "Protecting young people comes first. Always.",
+      "body": "Families, schools, and partners trust us with young people, and we take that seriously. Every Friends of St. Carlo Acutis program follows these standards.",
+      "link": "Read our youth safety policy →",
+      "items": [
+        {
+          "title": "Screened and trained adults.",
+          "body": "Every adult who works with youth completes a background check and safeguarding training."
+        },
+        {
+          "title": "No one-on-one contact.",
+          "body": "At least two screened adults are present, online or in person, and communication runs through approved channels with parents informed."
+        },
+        {
+          "title": "Parental consent.",
+          "body": "We get a parent's or guardian's consent before any minor takes part, signs up, or appears in a photo or video."
+        },
+        {
+          "title": "Privacy first.",
+          "body": "We collect only the information we need, explain how we use it, and never sell it."
+        },
+        {
+          "title": "A clear way to speak up.",
+          "body": "Young people, parents, and volunteers can raise a concern confidentially, and we respond."
+        }
+      ]
+    },
+    "whyCarlo": {
+      "eyebrow": "WHY CARLO",
+      "title": "A teenager who used technology well, and kept it in its place.",
+      "body": "St. Carlo Acutis taught himself to code and built websites to share what he loved with the world, yet limited himself to an hour of video games a week. He used technology to share truth and hope. We help young people do the same in an age of AI.",
+      "link": "Read Carlo's story →",
+      "imageCaption": "Portrait of Carlo"
+    },
+    "cta": {
+      "title": "Be Original. Lead with Good.",
+      "cards": [
+        {
+          "eyebrow": "YOUNG PEOPLE",
+          "title": "Want to lead? Join the Youth Council.",
+          "button": "Apply now"
+        },
+        {
+          "eyebrow": "SCHOOLS AND COMMUNITY GROUPS",
+          "title": "Bring a workshop or family session to your community.",
+          "button": "Host a program"
+        },
+        {
+          "eyebrow": "COMPANIES AND DONORS",
+          "title": "Fund a program and help young people lead with good.",
+          "button": "Partner with us"
+        }
+      ]
+    }
+  },
+  "partner": {
+    "meta": {
+      "title": "Partner With Us",
+      "description": "Partner with Friends of St. Carlo Acutis to help young people use AI and emerging technology wisely and for good — as an organization, a funder, or an individual donor."
+    },
+    "hero": {
+      "eyebrow": "PARTNER WITH US",
+      "title1": "Help a generation",
+      "title2": "shape their digital",
+      "title3": "world, not just",
+      "title4": "consume it.",
+      "body": "Young people are growing up alongside AI and emerging technologies. With the right skills, leaders, and support, they can shape them for good. Your partnership makes that possible.",
+      "ctaPrimary": "Donate now",
+      "ctaSecondary": "Become a partner",
+      "imageTag": "PHOTO OR SHORT VIDEO",
+      "imageCaption": "Young people leading a workshop"
+    },
+    "need": {
+      "eyebrow": "THE NEED",
+      "title": "Young people live with the impact of today's technology. They should help decide what's next.",
+      "body": "Social media, AI chatbots, and image generators have changed what it means to grow up. For too many young people, the cost shows up in their mental health, their relationships, and their safety.",
+      "cards": [
+        {
+          "label": "THEIR MENTAL HEALTH",
+          "value": "2×",
+          "stat1Label": "the risk of mental health problems for young people who spend more than 3 hours a day on social media. The average teen spends 3.5 hours.",
+          "stat1Source": "U.S. Surgeon General's Advisory, 2023",
+          "stat2Label": "Nearly 4 in 10 high school students report persistent sadness or hopelessness.",
+          "stat2Source": "CDC Youth Risk Behavior Survey, 2023"
+        },
+        {
+          "label": "THEIR RELATIONSHIPS",
+          "value": "1 in 3",
+          "stat1Label": "teens who use AI companions have chosen to talk with AI instead of a real person about something important or serious.",
+          "stat1Source": "Common Sense Media, 2025",
+          "stat2Label": "About 3 in 10 U.S. teens now use AI chatbots every day.",
+          "stat2Source": "Pew Research Center, December 2025"
+        },
+        {
+          "label": "THEIR SAFETY",
+          "value": "440,000+",
+          "stat1Label": "reports of child exploitation involving generative AI in just the first half of 2025, up from 67,000 in all of 2024.",
+          "stat1Source": "NCMEC data, reported by Axios, December 2025",
+          "stat2Label": "NCMEC receives nearly 100 reports of financial sextortion a day. Since 2021, at least 36 teenage boys have taken their lives after being victimized.",
+          "stat2Source": "NCMEC, 2025"
+        }
+      ],
+      "highlightValue": "34%",
+      "highlightTitle": "When it happens, most suffer in silence.",
+      "highlightBody": "Only 34% of young people targeted by deepfake nudes told a parent. Yet 62% of those who hadn't been targeted said they would.",
+      "highlightSource": "Thorn, Deepfake Nudes and Young People, March 2025"
+    },
+    "whyExist": {
+      "eyebrow": "WHY WE EXIST",
+      "title": "Protecting young people isn't enough. We help them lead.",
+      "body1": "Warnings and screen-time limits alone won't undo these harms. Young people need knowledge, confidence, and a voice of their own. That's why we equip them to be originals, not copies: to shape AI and emerging technology wisely, nurture the whole person, build authentic communities, and serve others.",
+      "body2": "We're working toward a world where young people are creators of digital culture that enriches their lives, strengthens their communities, and serves the common good."
+    },
+    "whatWeDo": {
+      "eyebrow": "WHAT WE DO",
+      "title": "Here's how we're changing that.",
+      "body": "Friends of St. Carlo Acutis is a nonprofit that helps young people use AI and emerging technology wisely and for good. Online and in person, our programs reach young people, the peers they trust, and the adults who guide them.",
+      "cards": [
+        {
+          "label": "LEARN",
+          "title": "The Originals Academy",
+          "body": "Hands-on workshops where young people learn how AI and emerging technologies work, question what they see online, and create something good."
+        },
+        {
+          "label": "LEAD",
+          "title": "The Originals Leadership Program",
+          "body": "Prepares young people to create positive digital culture, inspire their peers, and launch projects that make a difference."
+        },
+        {
+          "label": "SUPPORT",
+          "title": "Hearthlight Network",
+          "body": "Practical help for parents, educators, mentors, and every adult in a young person's life."
+        }
+      ],
+      "link": "Explore our programs →"
+    },
+    "impact": {
+      "eyebrow": "THE IMPACT",
+      "title": "What changes with your partnership.",
+      "body": "We measure what matters: who we reach, what they learn, and what they go on to do. Here is the change your support makes possible.",
+      "columns": [
+        {
+          "title": "FROM SCROLLING TO CREATING",
+          "body": "Young people who understand how AI and emerging technologies work, can tell what's real, and use these tools to create meaningful content that helps others."
+        },
+        {
+          "title": "FROM FOLLOWING TO LEADING",
+          "body": "Young leaders who inspire others through the content they create, the choices they make, and the communities they build."
+        },
+        {
+          "title": "FROM WORRY TO CONFIDENCE",
+          "body": "Parents, educators, and mentors who understand the digital world young people navigate and how to help."
+        },
+        {
+          "title": "RESULTS YOU CAN SEE",
+          "body": "Every partner receives regular updates on our reach, progress, and lessons learned."
+        }
+      ],
+      "visionEyebrow": "OUR VISION",
+      "visionTitle": "A world where young people shape technology to flourish and serve the common good.",
+      "visionCta": "Be part of it"
+    },
+    "opportunities": {
+      "eyebrow": "PARTNERSHIP OPPORTUNITIES",
+      "title": "Organizations and funders: choose the work you want to make possible.",
+      "body": "Each partnership level supports a different aspect of our mission. Partners receive a written agreement, updates on our work, and recognition as appropriate. Benefits for each level are outlined in our partnership brochure.",
+      "topEyebrow": "OUR HIGHEST LEVEL OF PARTNERSHIP",
+      "topTitle": "Original Partner",
+      "topSubtitle": "Powers the mission",
+      "topBody": "Provides transformative support for our mission, supporting strategic priorities across programs and organizational development.",
+      "topCta": "Start the conversation",
+      "tiers": [
+        {
+          "title": "Beacon Partner",
+          "subtitle": "Lights the way",
+          "body": "Provides significant support for one or more core programs, with flexible opportunities aligned to partner interests and organizational priorities."
+        },
+        {
+          "title": "Catalyst Partner",
+          "subtitle": "Sparks change",
+          "body": "Bring key workshops to young people or those who support them. Depending on the format, online or in person, you can support one or more sessions."
+        },
+        {
+          "title": "Bridge Partner",
+          "subtitle": "Builds pathways",
+          "body": "Supports a workshop, leadership activity, educational resource, or other mission-aligned initiative."
+        },
+        {
+          "title": "Lightkeeper Contributor",
+          "subtitle": "Gives what money can't buy",
+          "body": "Contributes technology, expertise, venues, equipment, or production support. Your team's skills can shape what young people learn."
+        }
+      ]
+    },
+    "brochure": {
+      "tag": "BROCHURE COVER IMAGE",
+      "imageCaption": "Partnership brochure cover",
+      "eyebrow": "PARTNERSHIP BROCHURE",
+      "title": "Together, we can change the story for a generation.",
+      "body": "Every partnership changes real outcomes: a teen who knows what to do when something goes wrong online, a parent who finally knows how to help, a young leader who brings their friends along. Our brochure shares how we do it, how we measure it, and how your partnership fits in.",
+      "ctaPrimary": "Download the brochure (PDF)",
+      "ctaSecondary": "Talk to our team"
+    },
+    "whyPartner": {
+      "eyebrow": "WHY PARTNER WITH US",
+      "title": "A partner you can stand behind.",
+      "columns": [
+        {
+          "title": "Youth led",
+          "body": "Our Youth Council gives young people a real voice in what we build, and peer leaders extend that influence within their schools, communities, and online networks."
+        },
+        {
+          "title": "Focused",
+          "body": "We focus on helping young people thrive in the digital world and empowering the adults who guide them."
+        },
+        {
+          "title": "Safe by design",
+          "body": "Screened, trained adults, parental consent, and privacy protections are built into every program."
+        },
+        {
+          "title": "Independent",
+          "body": "Partner support helps make our work possible, while program content and curriculum remain our responsibility."
+        }
+      ]
+    },
+    "giving": {
+      "eyebrow": "INDIVIDUAL GIVING",
+      "title": "Your gift helps young people lead with good.",
+      "body": "Individual gifts help us equip young people, support the adults who guide them, and develop the programs and resources that make this work possible. Every gift, of every size, helps move the mission forward.",
+      "cards": [
+        {
+          "title": "Become an Original",
+          "body": "Join our monthly giving community. Steady support helps us plan ahead, grow thoughtfully, and share regular updates on what young people are learning, creating, and leading."
+        },
+        {
+          "title": "Join the Leaders Circle",
+          "body": "For donors who make a leadership-level annual gift. Your support helps expand opportunities for young people to Be Original. Lead with Good."
+        },
+        {
+          "title": "Give in honor of someone",
+          "body": "Celebrate a graduate, a teacher, or a young person who inspires you with a gift in their name. We'll let them know."
+        },
+        {
+          "title": "Double your impact",
+          "body": "Many employers match gifts, and donor-advised funds can recommend a grant to Friends of St. Carlo Acutis, Inc., EIN [XX-XXXXXXX]."
+        }
+      ],
+      "formTitle": "Make a gift",
+      "formSubtitle": "Secure donation form",
+      "formToggleMonthly": "Monthly",
+      "formToggleOneTime": "One time",
+      "formAmounts": [
+        "$25",
+        "$50",
+        "$100",
+        "$250",
+        "$500",
+        "Other"
+      ],
+      "formHonor": "Make this gift in honor of someone",
+      "formCta": "Donate now",
+      "formNote": "Payments are processed securely. Gifts are tax-deductible to the extent allowed by law. You'll receive an email receipt."
+    },
+    "faq": {
+      "eyebrow": "QUESTIONS",
+      "title": "Good questions.",
+      "items": [
+        {
+          "question": "Is my gift tax-deductible?",
+          "answer": "Yes. Friends of St. Carlo Acutis is a 501(c)(3) nonprofit organization, and gifts are tax-deductible to the extent allowed by law. You'll receive a receipt by email."
+        },
+        {
+          "question": "How do you maintain independence?",
+          "answer": "We welcome our partners' expertise and advice, but responsibility for program content remains with us. That independence helps ensure our programs remain credible to families, schools, and the public."
+        },
+        {
+          "question": "Can I direct my gift to a specific program?",
+          "answer": "Yes. Note your preference when you give, or contact us and we'll make sure it gets there."
+        },
+        {
+          "question": "Can my company match my gift?",
+          "answer": "Many companies do. Check with your HR or giving team, then let us know so we can complete any paperwork."
+        },
+        {
+          "question": "How will I know my support made a difference?",
+          "answer": "We share regular updates on our work, the people we're reaching, and what we're learning along the way."
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Let's build something good together.",
+      "body": "The best partnerships start with a conversation. Tell us what matters to you, and we'll show you where your support can make the biggest difference.",
+      "ctaPrimary": "Contact our team",
+      "ctaSecondary": "Donate now",
+      "email": "hello@friendsofstcarloacutis.org"
+    }
   }
 }
