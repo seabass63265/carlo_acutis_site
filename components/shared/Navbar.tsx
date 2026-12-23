@@ -109,12 +109,12 @@ const PAGE_THEMES: Record<string, NavTheme> = {
   },
   "/youth-council": {
     bg: "bg-transparent",
-    scrollBg: "bg-cream/95 backdrop-blur-sm",
-    mobileBg: "bg-cream",
-    logoText: "text-navy",
-    linkText: "text-navy/50",
-    linkHover: "hover:text-navy",
-    divider: "border-navy/10",
+    scrollBg: "bg-navy-dark/90 backdrop-blur-sm",
+    mobileBg: "bg-navy-dark",
+    logoText: "text-white",
+    linkText: "text-white/60",
+    linkHover: "hover:text-white",
+    divider: "border-white/10",
   },
 };
 

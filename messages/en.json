@@ -3,7 +3,7 @@
     "aboutUs": "About Us",
     "carloStory": "Carlo's Story",
     "miracles": "Miracles",
-    "youthCouncil": "Youth Council",
+    "youthCouncil": "The Collective",
     "contact": "Contact",
     "donate": "Donate",
     "skip": "Skip →",
@@ -217,72 +217,331 @@
   },
   "youth": {
     "meta": {
-      "title": "Youth Council",
-      "description": "The Friends of Carlo Youth Council is an advisory body of young people (ages 14–21) helping shape youth programming, digital evangelization, and organizational culture. Applications are open."
+      "title": "The Originals Collective",
+      "description": "The Originals Collective is FOSCA's crew of young people, ages 14 to 24, who lead, create, and help decide what the organization does and what their generation sees and shares online."
     },
     "hero": {
-      "eyebrow": "The Friends of Carlo Youth Council",
-      "title1": "A Seat at",
-      "title2": "the Table",
-      "body": "Carlo Acutis was a teenager who used what he had — a laptop, a camera, a deep love for the Eucharist — to reach the whole world. The Youth Council is a group of young people doing the same thing for our generation: helping decide what Friends of Carlo builds, who it reaches, and how it feels to be part of it.",
-      "apply": "Apply to Join →",
-      "expected": "What's expected",
-      "imageAlt": "Young people gathered together"
-    },
-    "purpose": {
-      "eyebrow": "What It Is",
-      "title": "An advisory body to the Board of Directors",
-      "body1": "The Youth Council advises the Board of Directors on matters relating to youth programming and digital evangelization. Your job is to bring the perspective of the people we're actually trying to reach, and to make sure it's heard where decisions get made.",
-      "body2Before": "The Youth Council operates in an",
-      "body2Emphasis": "advisory",
-      "body2After": "— not fiduciary — capacity. It does not hold legal governance authority over the organization. Your job is to bring the perspective of the people we're actually trying to reach, and to make sure it's heard where decisions get made.",
-      "meetBoard": "Meet the Board of Directors",
-      "imageAlt": "Youth Council members meeting together"
-    },
-    "expect": {
-      "eyebrow": "What You'd Do",
-      "title": "Lead, Learn, and Make a Difference",
-      "intro": "Build leadership experience, contribute to meaningful initiatives, and strengthen your resume along the way.",
-      "items": [
-        {
-          "title": "Monthly check-ins",
-          "body": "A short monthly touchpoint to stay connected between meetings and keep projects moving."
-        },
-        {
-          "title": "Recommendations to the Board",
-          "body": "Share your ideas with the Board of Directors, so they can implement your recommendations."
-        },
-        {
-          "title": "One annual project",
-          "body": "Lead one project that advances the mission — you choose what it is."
-        }
+      "eyebrow": "THE ORIGINALS COLLECTIVE · AGES 14–24",
+      "title1": "The digital",
+      "title2": "world needs",
+      "title3": "more originals.",
+      "title4": "Be one.",
+      "body": "We're a crew of young people reshaping the digital world. We have a say in what FOSCA does, make content that does good, and help decide what our generation sees and shares. We lead. We create. We're Originals.",
+      "ctaPrimary": "Apply to join",
+      "ctaSecondary": "See what we do",
+      "imageTag": "SHORT VIDEO LOOP OR PHOTO",
+      "imageCaption": "Members laughing, filming, brainstorming",
+      "badges": [
+        "Lead",
+        "Create",
+        "Speak up"
       ]
     },
-    "who": {
-      "eyebrow": "Who Can Apply",
-      "title": "If this sounds like you, apply",
-      "requirements": [
+    "marquee": {
+      "items": [
+        "ORIGINALS, NOT COPIES",
+        "LEAD WITH GOOD",
+        "YOUR VOICE COUNTS",
+        "MAKE IT REAL"
+      ]
+    },
+    "whatIsIt": {
+      "eyebrow": "SO, WHAT IS IT?",
+      "titlePlain": "Not a club. Not a class. ",
+      "titleHighlight": "A crew that runs things.",
+      "body": "The Originals Collective is where young people take the lead. We use our voice, start conversations that matter, have each other's backs, make content that inspires, and show the world what tech for good looks like.",
+      "stats": [
         {
-          "value": "Ages 14–21",
-          "label": "Open to applicants between the ages of 14 and 21"
+          "value": "14–24",
+          "label": "Your age range. High school, college, and beyond.",
+          "color": "blue"
         },
         {
-          "value": "Any faith",
-          "label": "Applicants of any faith background are welcome"
+          "value": "7–15",
+          "label": "Members per year, leads included. Small crew, big impact.",
+          "color": "orange"
         },
         {
           "value": "1 year",
-          "label": "A one-year commitment to the Council and its work"
+          "label": "Per term. Love it? Stay for a second.",
+          "color": "green"
+        },
+        {
+          "value": "Online + IRL",
+          "label": "Join from anywhere. Meet up when we can.",
+          "color": "yellow"
         }
       ],
-      "note": "We want the Council to represent a real range of parishes, schools, and communities — so wherever you're from, your perspective is part of what makes it work.",
-      "imageAlt": "Young people together"
+      "quoteMain": "A seat at the table. Our Collective Lead reports to the Board of Directors, making sure our voices are part of the conversation.",
+      "quoteAside": "Yes, the actual Board. No, it's not boring. (Okay, sometimes a little.)"
     },
-    "apply": {
-      "eyebrow": "Applications Are Open",
-      "title": "Ready to help build it?",
-      "body": "The application takes a few minutes. Tell us who you are, where you're from, and why you want a seat at the table.",
-      "cta": "Start the Application →"
+    "leaders": {
+      "eyebrow": "MEET OUR LEADERS",
+      "title": "Led by young people. For real.",
+      "body": "Our leads are elected every year by the members themselves.",
+      "collectiveLead": {
+        "tag": "COLLECTIVE LEAD",
+        "photoTag": "PHOTO OF COLLECTIVE LEAD",
+        "photoCaption": "Collective Lead's photo",
+        "name": "[First name, Last initial]",
+        "meta": "[Age] · [City, Country] · [One fun fact, e.g., “Edits videos at 2x speed”]",
+        "bio": "[Short bio: 2–3 sentences on who they are, what they're into, and what they've made or led.]",
+        "role": "Leads our mission and meetings, guides our goals, represents the Collective, and brings our ideas and accomplishments to the Board."
+      },
+      "otherLeads": [
+        {
+          "tag": "DEPUTY LEAD",
+          "photoCaption": "Deputy Lead photo",
+          "name": "[Name]",
+          "bio": "[Short bio: 2–3 sentences about them.]",
+          "role": "Supports the Lead, steps in when needed, and keeps our projects on track.",
+          "color": "blue"
+        },
+        {
+          "tag": "COMMUNICATIONS LEAD",
+          "photoCaption": "Communications Lead photo",
+          "name": "[Name]",
+          "bio": "[Short bio: 2–3 sentences about them.]",
+          "role": "Keeps our records, keeps the crew in the loop, and runs our socials.",
+          "color": "orange"
+        },
+        {
+          "tag": "COMMUNITY LEAD",
+          "photoCaption": "Community Lead photo",
+          "name": "[Name]",
+          "bio": "[Short bio: 2–3 sentences about them.]",
+          "role": "Champions our members, keeps the crew connected, and reaches young people everywhere.",
+          "color": "green"
+        },
+        {
+          "tag": "PROGRAMS LEAD",
+          "photoCaption": "Programs Lead photo",
+          "name": "[Name]",
+          "bio": "[Short bio: 2–3 sentences about them.]",
+          "role": "Helps steer our programs, keeps them running, and makes sure they make a difference.",
+          "color": "yellow"
+        }
+      ]
+    },
+    "actuallyDo": {
+      "eyebrow": "WHAT WE ACTUALLY DO",
+      "titlePlain": "Less scrolling. ",
+      "titleHighlight": "More creating.",
+      "items": [
+        {
+          "title": "Level-Up Workshops",
+          "body": "Build the skills that get you places: leading a team, pitching ideas, running projects, and thinking smart about AI, games, and social media.",
+          "color": "blue",
+          "icon": "bolt"
+        },
+        {
+          "title": "Real Talk Roundtables",
+          "body": "Join honest conversations about the stuff that hits different online: AI friends, deepfakes, scams, comparison, burnout. Plus what to do when something goes wrong. No lectures.",
+          "color": "orange",
+          "icon": "chat"
+        },
+        {
+          "title": "Create for Good",
+          "body": "Make videos, podcasts, memes, art, music, and campaigns that inspire, not drain.",
+          "color": "yellow",
+          "icon": "video"
+        },
+        {
+          "title": "Pass It On",
+          "body": "Learn it, then teach it. Get trained through the Originals Leadership Program, then lead sessions and mentor others in your school or community.",
+          "color": "green",
+          "icon": "people"
+        }
+      ],
+      "closing": "Got an idea that's not on this list? Reach out. We want to hear it."
+    },
+    "inItForYou": {
+      "eyebrow": "WHAT'S IN IT FOR YOU",
+      "title": "You give your ideas and time. You get a lot back.",
+      "items": [
+        {
+          "title": "Real leadership experience",
+          "body": "Not “participated in.” Led. Planned. Presented. Created. Mentored.",
+          "color": "gold"
+        },
+        {
+          "title": "A college and job app glow-up",
+          "body": "Projects you can point to, plus adults who know your work and can write you a reference.",
+          "color": "orange"
+        },
+        {
+          "title": "Skills that stick",
+          "body": "Public speaking, content creation, AI know-how, teamwork, and making a call when it's hard.",
+          "color": "green"
+        },
+        {
+          "title": "Friends around the world",
+          "body": "People who get it, from different schools, jobs, cities, and countries around the world.",
+          "color": "blue"
+        },
+        {
+          "title": "Service hours",
+          "body": "Count your time toward school or graduation service requirements (check with your school).",
+          "color": "gold"
+        },
+        {
+          "title": "Mentors in your corner",
+          "body": "Adults who've built things, cheering you on and helping you level up.",
+          "color": "orange"
+        }
+      ]
+    },
+    "whyCarlo": {
+      "eyebrow": "WHY CARLO",
+      "title": "He was 15, taught himself to code, and used the internet to share what he loved.",
+      "body": "He also capped his gaming at an hour a week, which, respect. He said everyone is born an original, but many end up as photocopies. That's where our name and our vibe come from.",
+      "link": "Read Carlo's story →",
+      "imageCaption": "Carlo"
+    },
+    "gallery": {
+      "eyebrow": "THE GALLERY",
+      "title": "Making an impact, one moment at a time.",
+      "items": [
+        {
+          "tag": "Featured video",
+          "color": "blue"
+        },
+        {
+          "tag": "Photo",
+          "color": "orange"
+        },
+        {
+          "tag": "Photo",
+          "color": "green"
+        },
+        {
+          "tag": "Video clip",
+          "color": "yellow"
+        },
+        {
+          "tag": "Photo",
+          "color": "blue"
+        }
+      ],
+      "removalNote": "See yourself and want it removed? Email us at",
+      "email": "hello@friendsofstcarloacutis.org",
+      "followLink": "Follow us for more →"
+    },
+    "join": {
+      "eyebrow": "HOW TO JOIN",
+      "title": "Think you've got what it takes? ",
+      "titleHighlight": "You probably do.",
+      "fitTitle": "You're a fit if you…",
+      "fitItems": [
+        "Are 14 to 24 years old",
+        "Care about how tech and AI shape your generation",
+        "Like doing things, not just joining them",
+        "Can show up for check-in calls and the projects you choose"
+      ],
+      "fitNote": "No tech genius required. No follower count required. Just you, being original and inspiring.",
+      "howTitle": "How it works",
+      "howSteps": [
+        {
+          "title": "Pick your portal.",
+          "body": "One for ages 14–17, one for ages 18–24."
+        },
+        {
+          "title": "Apply.",
+          "body": "Tell us about you, in writing or a 2-minute video."
+        },
+        {
+          "title": "Quick chat.",
+          "body": "A short, friendly video call. Not a job interview."
+        },
+        {
+          "title": "Welcome in.",
+          "body": "Orientation within 30 days, and you're part of the crew."
+        }
+      ],
+      "teenPortal": {
+        "badge": "AGES 14–17",
+        "title": "Teen portal",
+        "intro": "Because you're under 18, a guardian needs to say yes. Here's how we keep you safe:",
+        "safeguards": [
+          "Your guardian signs a consent form before anything else happens",
+          "They're kept in the loop on all communication",
+          "Every adult is vetted and trained, and there's never one-on-one contact",
+          "Photos or video of you only with their signed media release"
+        ],
+        "fields": {
+          "firstName": "First name",
+          "email": "Your email",
+          "parentName": "Guardian's name",
+          "parentEmail": "Guardian's email",
+          "answer": "What would you build, change, or fix online?"
+        },
+        "note": "Rather show than tell? You can send a 2-minute video in the next step. We only use your info to review your application.",
+        "privacyLink": "Privacy Policy",
+        "submit": "Send it"
+      },
+      "adultPortal": {
+        "badge": "AGES 18–24",
+        "title": "18+ portal",
+        "intro": "No permission slips. Just tell us who you are and what you'd bring.",
+        "fields": {
+          "firstName": "First name",
+          "email": "Your email",
+          "location": "Where are you right now?",
+          "answer": "What would you build, change, or fix online?"
+        },
+        "locationOptions": [
+          "Pick one",
+          "High school",
+          "College or university",
+          "Working",
+          "Something else"
+        ],
+        "note": "Rather show than tell? You can send a 2-minute video in the next step. We only use your info to review your application.",
+        "privacyLink": "Privacy Policy",
+        "submit": "Send it"
+      },
+      "formSending": "Sending…",
+      "formSentTitle": "Thanks for applying!",
+      "formSentBody": "We'll be in touch soon.",
+      "formError": "Something went wrong. Please try again."
+    },
+    "faq": {
+      "eyebrow": "QUESTIONS",
+      "title": "Questions? Fair.",
+      "items": [
+        {
+          "question": "Is this a religious group?",
+          "answer": "No. It's open to everyone, whatever you believe or don't. We're inspired by Carlo Acutis, a teenager who used tech for good. What brings us together is making the digital world safer and better."
+        },
+        {
+          "question": "Does it cost anything?",
+          "answer": "Zero. It's free to apply and free to be a member."
+        },
+        {
+          "question": "Do I need to be good at tech?",
+          "answer": "Not at all. If you care about what people see and share online, you're already qualified. Creators, talkers, organizers, artists, gamers: there's a place for everyone. Bring your ideas, your voice, and your time. We'll help you grow from wherever you start."
+        },
+        {
+          "question": "Is it online or in person?",
+          "answer": "Mostly online, so you can join from anywhere in the world. We meet in person when we can."
+        },
+        {
+          "question": "What if I don't get picked?",
+          "answer": "You can still be part of FOSCA. Apply again next year, and in the meantime there are lots of ways to get involved: join workshops through the Originals Academy, volunteer at events, help create content, or bring a program to your school. Many future members start out this way, and it's the best way to get to know us."
+        },
+        {
+          "question": "Is it safe?",
+          "answer": "Yes. Every adult who works with us is fully vetted and trained. Members under 18 never have one-on-one contact with an adult, and we get a guardian's OK before they join."
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Not ready to apply? No stress.",
+      "body": "Follow along, see what we're making, and jump in when it feels right.",
+      "ctaPrimary": "Follow us",
+      "ctaSecondary": "Send this to a friend",
+      "parentNote": "Guardian or teacher? Here's how we keep members safe: screened adults, no one-on-one contact, guardian consent, and privacy first.",
+      "parentLink": "Read our youth safety policy →"
     }
   },
   "common": {
