@@ -39,7 +39,10 @@
     "terms": "Terms of Use",
     "accessibility": "Accessibility",
     "changeLanguage": "🌐 Change Language",
-    "brand": "Friends of St. Carlo Acutis"
+    "brand": "Friends of St. Carlo Acutis",
+    "orgLine": "Friends of St. Carlo Acutis, Inc. · EIN: 39-3926280",
+    "taxDisclosure": "Friends of St. Carlo Acutis is a 501(c)(3) nonprofit organization. Contributions are tax-deductible to the extent allowed by law, excluding the fair market value of any goods or services received. Please consult your tax advisor for guidance.",
+    "contactEmail": "hello@friendsofstcarloacutis.org"
   },
   "contact": {
     "titleLine1": "LET'S",

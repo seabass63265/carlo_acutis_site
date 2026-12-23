@@ -122,8 +122,24 @@ export default async function Footer() {
           ))}
         </div>
 
+        {/* Legal / tax-status row */}
+        <div className="pt-8 flex flex-col lg:flex-row justify-between gap-6 lg:gap-10">
+          <div className="max-w-xl">
+            <p className="text-white/70 text-sm font-semibold mb-1.5">{t("orgLine")}</p>
+            <p className="text-white/40 text-xs leading-relaxed">{t("taxDisclosure")}</p>
+          </div>
+          <div className="shrink-0 text-left lg:text-right">
+            <a
+              href={`mailto:${t("contactEmail")}`}
+              className="text-white/60 hover:text-gold text-sm underline underline-offset-2 transition-colors duration-200"
+            >
+              {t("contactEmail")}
+            </a>
+          </div>
+        </div>
+
         {/* Bottom row */}
-        <div className="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div className="pt-6 mt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-white/30 text-xs">
             {t("copyright", { year: new Date().getFullYear() })}
           </p>
