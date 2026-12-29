@@ -86,7 +86,7 @@ export default function SplashPage() {
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
-          backgroundImage: "url('/splash/language_section.png')",
+          backgroundImage: "url('/carlo/carlobackground.png')",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
