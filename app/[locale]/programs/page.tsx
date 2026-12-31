@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import AnimateIn from "@/components/shared/AnimateIn";
@@ -565,11 +566,13 @@ async function WhyCarlo() {
       <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.6fr] gap-12 items-center">
         <AnimateIn direction="right">
           <div>
-            <span className="inline-block bg-navy/5 text-navy/50 text-[10px] font-bold tracking-[0.08em] uppercase px-2.5 py-1 rounded-sm mb-3">
-              PHOTO
-            </span>
-            <div className="relative w-full aspect-[3/4] rounded-sm overflow-hidden bg-cream-dark flex items-center justify-center">
-              <p className="text-navy/40 text-sm px-6 text-center">{t("imageCaption")}</p>
+            <div className="relative w-full aspect-[3/4] rounded-sm overflow-hidden bg-cream-dark">
+              <Image
+                src="/carlo/carloportrait1.jpeg"
+                alt={t("imageCaption")}
+                fill
+                className="object-cover"
+              />
             </div>
           </div>
         </AnimateIn>
