@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { FiZap, FiMessageCircle, FiVideo, FiUsers } from "react-icons/fi";
@@ -6,6 +7,7 @@ import { FaFacebookF, FaInstagram, FaTiktok } from "react-icons/fa";
 import AnimateIn from "@/components/shared/AnimateIn";
 import FaqAccordion, { type FaqItem } from "@/components/shared/FaqAccordion";
 import CollectiveApplyForms from "@/components/youth/CollectiveApplyForms";
+import HeroVideoWithAudio from "@/components/youth/HeroVideoWithAudio";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("youth.meta");
@@ -104,11 +106,8 @@ async function Hero() {
 
         <AnimateIn delay={0.15} direction="left">
           <div className="relative">
-            <span className="inline-block bg-gold-dark text-white text-[10px] font-bold tracking-[0.1em] uppercase px-3 py-1.5 rounded-sm mb-3">
-              {t("imageTag")}
-            </span>
             <div className="relative w-full aspect-[4/5] sm:aspect-[4/4] rounded-2xl overflow-hidden bg-navy-light flex items-center justify-center">
-              <p className="text-white/40 text-sm px-8 text-center">{t("imageCaption")}</p>
+              <HeroVideoWithAudio src="/shared/calromeeting.mp4" />
             </div>
             {badges.map((badge, i) => (
               <span
@@ -347,11 +346,13 @@ async function WhyCarlo() {
       <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-10 items-center">
         <AnimateIn direction="right">
           <div>
-            <span className="inline-block bg-gold-dark text-white text-[10px] font-bold tracking-[0.1em] uppercase px-3 py-1.5 rounded-sm mb-3">
-              PORTRAIT OF CARLO
-            </span>
-            <div className="relative w-56 h-56 rounded-full overflow-hidden bg-gold-light/50 flex items-center justify-center">
-              <p className="text-gold-dark text-sm">{t("imageCaption")}</p>
+            <div className="relative w-56 h-56 rounded-full overflow-hidden bg-gold-light/50">
+              <Image
+                src="/carlo/carloportrait.webp"
+                alt={t("imageCaption")}
+                fill
+                className="object-cover"
+              />
             </div>
           </div>
         </AnimateIn>
