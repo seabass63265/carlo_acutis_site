@@ -80,11 +80,13 @@ async function Hero() {
 
         <AnimateIn delay={0.15} direction="left">
           <div>
-            <span className="inline-block bg-gold-dark text-white text-[10px] font-bold tracking-[0.1em] uppercase px-3 py-1.5 rounded-sm mb-3">
-              {t("imageTag")}
-            </span>
-            <div className="relative w-full aspect-[4/3] rounded-sm overflow-hidden bg-navy-light flex items-center justify-center">
-              <p className="text-white/40 text-sm px-8 text-center">{t("imageCaption")}</p>
+            <div className="relative w-full aspect-[4/3] rounded-sm overflow-hidden bg-navy-light">
+              <Image
+                src="/carlo/laptop.jpg"
+                alt={t("imageCaption")}
+                fill
+                className="object-cover"
+              />
             </div>
           </div>
         </AnimateIn>
@@ -223,6 +225,7 @@ function ProgramDetail({
   ctaSecondaryColor,
   imageCaption,
   imageBg,
+  imageSrc,
 }: {
   id: string;
   reverse?: boolean;
@@ -249,18 +252,27 @@ function ProgramDetail({
   ctaSecondaryColor: string;
   imageCaption: string;
   imageBg: string;
+  imageSrc?: string;
 }) {
   return (
     <section id={id} className="bg-cream py-20 px-6 sm:px-12 lg:px-24 scroll-mt-20">
       <div className={`max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start ${reverse ? "lg:[&>*:first-child]:order-2" : ""}`}>
         <AnimateIn direction={reverse ? "left" : "right"}>
           <div>
-            <span className="inline-block bg-navy/5 text-navy/50 text-[10px] font-bold tracking-[0.08em] uppercase px-2.5 py-1 rounded-sm mb-3">
-              PHOTO
-            </span>
-            <div className={`relative w-full aspect-[4/3] rounded-sm overflow-hidden flex items-center justify-center ${imageBg}`}>
-              <p className="text-sm px-8 text-center opacity-70">{imageCaption}</p>
-            </div>
+            {imageSrc ? (
+              <div className="relative w-full aspect-[4/3] rounded-sm overflow-hidden">
+                <Image src={imageSrc} alt={imageCaption} fill className="object-cover" />
+              </div>
+            ) : (
+              <>
+                <span className="inline-block bg-navy/5 text-navy/50 text-[10px] font-bold tracking-[0.08em] uppercase px-2.5 py-1 rounded-sm mb-3">
+                  PHOTO
+                </span>
+                <div className={`relative w-full aspect-[4/3] rounded-sm overflow-hidden flex items-center justify-center ${imageBg}`}>
+                  <p className="text-sm px-8 text-center opacity-70">{imageCaption}</p>
+                </div>
+              </>
+            )}
           </div>
         </AnimateIn>
 
@@ -366,6 +378,7 @@ async function Academy() {
       ctaSecondaryColor="border-blue-700/40 text-blue-700 hover:border-blue-700"
       imageCaption={t("imageCaption")}
       imageBg="bg-blue-50 text-blue-900"
+      imageSrc="/carlo/workshop.jpg"
     />
   );
 }
