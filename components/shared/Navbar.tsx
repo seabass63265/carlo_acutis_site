@@ -1,5 +1,5 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { usePathname } from "@/i18n/navigation";
 import { motion, AnimatePresence } from "framer-motion";
@@ -157,6 +157,13 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [carloVideo, setCarloVideo] = useState(false);
   const [fadeOut, setFadeOut] = useState(false);
+  const carloVideoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    if (carloVideo) {
+      carloVideoRef.current?.play().catch(() => {});
+    }
+  }, [carloVideo]);
   const [carloDropdownOpen, setCarloDropdownOpen] = useState(false);
   const [mobileCarloOpen, setMobileCarloOpen] = useState(false);
   const pathname = usePathname();
@@ -256,6 +263,7 @@ export default function Navbar() {
           className="fixed inset-0 z-[200] bg-black"
         >
           <video
+            ref={carloVideoRef}
             src="/cameravideo.mp4"
             autoPlay
             playsInline

@@ -63,15 +63,9 @@ export default function SplashPage() {
   const [preloaderDone, setPreloaderDone] = useState(false);
   const [videoLocale, setVideoLocale] = useState<string | null>(null);
   const [fadeToBlack, setFadeToBlack] = useState(false);
-
   useEffect(() => {
-    const stored = localStorage.getItem("carlo-locale");
-    if (stored && LOCALES.some((l) => l.code === stored)) {
-      router.replace(`/${stored}`);
-    } else {
-      setReady(true);
-    }
-  }, [router]);
+    setReady(true);
+  }, []);
 
   function selectLocale(code: string) {
     if (videoLocale) return;
@@ -125,6 +119,7 @@ export default function SplashPage() {
             <video
               src="/carlointro.mp4"
               autoPlay
+              muted
               playsInline
               className="w-full h-full object-cover"
               onEnded={() => {
