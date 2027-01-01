@@ -13,7 +13,7 @@ async function Mission() {
   const t = await getTranslations("home.mission");
 
   return (
-    <section className="overflow-hidden bg-navy-dark">
+    <section id="mission" className="overflow-hidden bg-navy-dark">
 
       {/* Headline + icon */}
       <div className="px-6 pt-20 pb-14 text-center">

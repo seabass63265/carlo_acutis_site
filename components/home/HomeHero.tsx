@@ -17,10 +17,30 @@ export default function HomeHero() {
         { label: t("navAbout"), href: "/about" },
       ]}
       mainText={t("mainText")}
-      readMoreLink="/carlo"
+      readMoreLink="#mission"
       onReadMoreClick={(e) => {
         e.preventDefault();
-        window.dispatchEvent(new CustomEvent("carlo-story-click"));
+        const target = document.getElementById("mission");
+        if (!target) return;
+
+        const startY = window.scrollY;
+        const targetY = startY + target.getBoundingClientRect().top;
+        const distance = targetY - startY;
+        const duration = 220;
+        let startTime: number | null = null;
+
+        const easeInOutQuad = (t: number) =>
+          t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+
+        function step(timestamp: number) {
+          if (startTime === null) startTime = timestamp;
+          const elapsed = timestamp - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          window.scrollTo(0, startY + distance * easeInOutQuad(progress));
+          if (progress < 1) requestAnimationFrame(step);
+        }
+
+        requestAnimationFrame(step);
       }}
       imageSrc="/home/carloheropic0.png"
       imageAlt={t("imageAlt")}

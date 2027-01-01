@@ -216,8 +216,18 @@ export const MinimalistHero = ({
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 1.2 }}
-          className={`items-center space-x-4 md:-translate-x-16 ${footerText ? 'hidden md:flex' : 'flex'}`}
+          className={`flex-col items-start gap-3 md:flex-row md:items-center md:space-x-4 md:gap-0 md:-translate-x-16 ${footerText ? 'hidden md:flex' : 'flex'}`}
         >
+          {!headlineSplit && (
+            <a
+              href={readMoreLink}
+              onClick={onReadMoreClick}
+              className="md:hidden inline-flex items-center gap-1.5 text-xs font-medium tracking-widest uppercase text-foreground/70"
+            >
+              {t('readMore')}
+              <span aria-hidden="true">→</span>
+            </a>
+          )}
           {footerText ? (
             <motion.div
               className="flex items-center gap-2 cursor-default select-none"
